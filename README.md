@@ -1,4 +1,21 @@
-## Hi there 👋
+## Yourbrolol there 😈
+- Developing awful software (segfaults on launch)
+- Self-proclaimed Linux pro (constantly forgets what `sed` does)
+- Procrastinating 🫠 — will finish this README... eventually™
+- From 🇺🇦, speaks 🇺🇦 and 🇺🇸 well (and fluent in compiler errors)
+- Good at Python & JS, learning Rust & C++ (borrow checker and I are in a toxic relationship)
+
+### Favourite quote:
+> "It works on my machine." — every developer, 5 seconds before pushing to prod
+
+- 🔭 Currently working on: making snakeML slower than PyTorch, on purpose (small, runs anywhere, suffer everywhere)
+- 🌱 Currently learning: Rust, C++, and how to pronounce `sed` correctly
+- 👯 Looking to collaborate on: anything with `team404NotFound` (ironically, we're never found)
+- 🤔 Looking for help with: life decisions, and tabs vs spaces (I use both, sorry)
+- 💬 Ask me about: Chattd — "client-first" messenger (E2E encrypted soon™, trust me bro)
+- 📫 How to reach me: open an issue, I'll close it with a joke
+- 😄 Pronouns: he/him (probably, I'll check the docs later)
+- ⚡ Fun fact: I have a Pull Shark achievement but still can't pull myself together
 
 <!--
 **yourbrolol/yourbrolol** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
