@@ -1,3 +1,5 @@
+![banner](banner/image1.png)
+
 ## Yourbrolol there 😈
 - Developing awful software (segfaults on launch)
 - Self-proclaimed Linux pro (constantly forgets what `sed` does)
