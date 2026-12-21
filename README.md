@@ -6,7 +6,9 @@
 - Good at Python & JS, learning Rust & C++ (borrow checker and I are in a toxic relationship)
 
 ### Favourite quote:
-> "The exact reason to use compiled languages: so your segfaults are blazing fast."
+> "sudo fixes 90% of problems. The other 10% need a reinstall."
+> "TODO: add comments. TODO: add functionality. TODO: add TODOs."
+> "Rust: memory safety guaranteed, mental safety not included."
 
 - 🔭 Currently working on: making snakeML slower than PyTorch, on purpose (small, runs anywhere, suffer everywhere)
 - 🌱 Currently learning: Rust, C++, and how to pronounce `sed` correctly
