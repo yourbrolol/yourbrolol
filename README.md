@@ -6,7 +6,7 @@
 - Good at Python & JS, learning Rust & C++ (borrow checker and I are in a toxic relationship)
 
 ### Favourite quote:
-> "It works on my machine." — every developer, 5 seconds before pushing to prod
+> "The exact reason to use compiled languages: so your segfaults are blazing fast."
 
 - 🔭 Currently working on: making snakeML slower than PyTorch, on purpose (small, runs anywhere, suffer everywhere)
 - 🌱 Currently learning: Rust, C++, and how to pronounce `sed` correctly
