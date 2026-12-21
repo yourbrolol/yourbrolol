@@ -8,7 +8,7 @@
 ### Favourite quote:
 > "sudo fixes 90% of problems. The other 10% need a reinstall."
 > "TODO: add comments. TODO: add functionality. TODO: add TODOs."
-> "Rust: memory safety guaranteed, mental safety not included."
+> **"Do one thing and do it well." - UNIX**
 
 - 🔭 Currently working on: making snakeML slower than PyTorch, on purpose (small, runs anywhere, suffer everywhere)
 - 🌱 Currently learning: Rust, C++, and how to pronounce `sed` correctly
